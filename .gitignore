@@ -1,0 +1,5 @@
+node_modules/
+dist/
+src/infodengue.anterior.json
+.env
+.DS_Store
