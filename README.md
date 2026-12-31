@@ -33,7 +33,7 @@ Protótipo de painel web para monitoramento, registro de focos e prevenção da 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/riquinkrl/RadarAedesPI.git](https://github.com/riquinkrl/RadarAedesPI.git)
+   git clone https://github.com/riquinkrl/RadarAedesPI.git
    ```
 
 2. **Entre na pasta criada pelo clone:**
